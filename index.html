@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <div  >
+            <button id="one">1</button>
+        </div>
+        <div  >
+            <button id="two">2</button>
+        </div>
+        <div  >
+            <button id="three">3</button>
+        </div>
+        <div  >
+            <button id="four">4</button>
+        </div>
+       
+
+    </div>
+
+    <div>
+        <div class="take-all" id="p1" style="display: visible;"><p>this is 1</p></div>
+
+        <div class="take-all" id="p2" style="display: none;"><p>this is 2</p></div>
+
+        <div class="take-all" id="p3" style="display: none;"><p>this is 3</p></div>
+
+        <div class="take-all" id="p4" style="display: none;"><p>this is 4</p></div>
+    </div>
+
+
+
+    <script>
+
+        document.getElementById("one").addEventListener("click", function (e){
+           const divs = document.getElementsByClassName("take-all")
+
+            for(const div of divs){
+                div.style.display = "none"
+            }
+
+            document.getElementById("p1").style.display = "block"
+
+        })
+
+
+        document.getElementById("two").addEventListener("click", function (e){
+           const divs = document.getElementsByClassName("take-all")
+
+            for(const div of divs){
+                div.style.display = "none"
+            }
+
+            document.getElementById("p2").style.display = "block"
+
+        })
+
+        document.getElementById("three").addEventListener("click", function (e){
+           const divs = document.getElementsByClassName("take-all")
+
+            for(const div of divs){
+                div.style.display = "none"
+            }
+
+            document.getElementById("p3").style.display = "block"
+
+        })
+
+        document.getElementById("four").addEventListener("click", function (e){
+           const divs = document.getElementsByClassName("take-all")
+
+            for(const div of divs){
+                div.style.display = "none"
+            }
+
+            document.getElementById("p4").style.display = "block"
+
+        })
+
+
+    </script>
+</body>
+</html>
